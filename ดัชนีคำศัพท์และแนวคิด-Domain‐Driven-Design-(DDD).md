@@ -1,4 +1,4 @@
-**ดัชนีคำศัพท์และแนวคิด Domain-Driven Design (DDD)**
+## ดัชนีคำศัพท์และแนวคิด Domain-Driven Design (DDD)
 
 **I. แนวคิดหลักของ Domain-Driven Design (DDD)**
 
