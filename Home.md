@@ -7,6 +7,9 @@ Domain-Driven Design เน้นการทำให้ **แนวคิด�
 * **[สารบัญ](https://github.com/chavp/DomainDriventDesignByPrinciplesPatternsPractices/wiki/%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%9A%E0%B8%B1%E0%B8%8D:-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AD%E0%B8%AD%E0%B8%81%E0%B9%81%E0%B8%9A%E0%B8%9A%E0%B9%82%E0%B8%94%E0%B8%A2%E0%B8%A2%E0%B8%B6%E0%B8%94%E0%B9%82%E0%B8%94%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81-(Domain%E2%80%90Driven-Design-%E2%80%90-DDD))**
   * [บทนำ](https://github.com/chavp/DomainDriventDesignByPrinciplesPatternsPractices/wiki/บทนำ)
   * [ส่วนที่ 1: การออกแบบเชิงกลยุทธ์ (Strategic Design)](https://github.com/chavp/DomainDriventDesignByPrinciplesPatternsPractices/wiki/%E0%B8%AA%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88-1:-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AD%E0%B8%AD%E0%B8%81%E0%B9%81%E0%B8%9A%E0%B8%9A%E0%B9%80%E0%B8%8A%E0%B8%B4%E0%B8%87%E0%B8%81%E0%B8%A5%E0%B8%A2%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%8C-(Strategic-Design))
+
+* **[คำถาม-คำตอบ](https://github.com/chavp/DomainDriventDesignByPrinciplesPatternsPractices/wiki/%E0%B8%84%E0%B8%B3%E0%B8%96%E0%B8%B2%E0%B8%A1%E2%80%90%E0%B8%84%E0%B8%B3%E0%B8%95%E0%B8%AD%E0%B8%9A)**
+
 * **[ดัชนีคำศัพท์และแนวคิด Domain-Driven Design (DDD)](https://github.com/chavp/DomainDriventDesignByPrinciplesPatternsPractices/wiki/%E0%B8%94%E0%B8%B1%E0%B8%8A%E0%B8%99%E0%B8%B5%E0%B8%84%E0%B8%B3%E0%B8%A8%E0%B8%B1%E0%B8%9E%E0%B8%97%E0%B9%8C%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%81%E0%B8%99%E0%B8%A7%E0%B8%84%E0%B8%B4%E0%B8%94-Domain%E2%80%90Driven-Design-(DDD))**
 
 * **[เอกสารอ้างอิง](https://github.com/chavp/DomainDriventDesignByPrinciplesPatternsPractices/wiki/%E0%B9%80%E0%B8%AD%E0%B8%81%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%AD%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AD%E0%B8%B4%E0%B8%87)**
