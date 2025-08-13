@@ -1,6 +1,11 @@
 **Shared Kernel (แกนที่ใช้ร่วมกัน)** เป็นหนึ่งในรูปแบบ (pattern) ที่ใช้ในการจัดการความสัมพันธ์และการรวมระบบ (integration) ระหว่าง **Bounded Contexts (บริบทที่มีขอบเขต)** ตั้งแต่สองบริบทขึ้นไปที่ทำงานร่วมกันอย่างใกล้ชิด
 
-![alt](https://github.com/chavp/DomainDriventDesignByPrinciplesPatternsPractices/blob/main/docs/images/shared-kernel.png)
+<p align="center">
+<img src="https://github.com/chavp/DomainDriventDesignByPrinciplesPatternsPractices/blob/main/docs/images/shared-kernel.png" 
+        alt="Picture" 
+        height="500" 
+        style="display: block; margin: 0 auto" />
+</p>
 
 **Shared Kernel คืออะไร?**
 Shared Kernel คือ **การกำหนดส่วนย่อยของ Domain Model และโค้ดที่เกี่ยวข้องที่ทีมตั้งแต่สองทีมขึ้นไปตกลงที่จะใช้ร่วมกัน** ส่วนที่ใช้ร่วมกันนี้จะถูกจัดการเป็นพิเศษ โดยที่การเปลี่ยนแปลงใดๆ จะต้องมีการปรึกษาหารือกับทีมอื่น ๆ ที่เกี่ยวข้อง.
